@@ -1,20 +1,22 @@
 # Sonde GUI
 
-GUI showing what is going on in the so-called ``supersonde``.
+GUI for the so-called Acbotics SuperSonde.
 
-It READS from its LOCAL redis server, which is WRITTEN by the on-boat DDH.
+It displays its interactions with a remote DDH that will pull files from it.
+
+![Acbotics SuperSonde GUI](scripts/ss_screenshot.png)
 
 
 
 ## DDH requirements
 
-The following is the list of requirements for DDH to download Acbotics sondes:
+The following is the list of requirements for a DDH to download a sonde:
 
 - Create adhoc network SSID such as ``MY_ADHOC_2``.
 - Create IP address such as 192.168.9.2, that is the 9.x range.
-- Set [monitored_sondes] in file ``config.toml``. This is where the sonde IP address (next section) will go.
-- Set [behavior][fol_remote_dat_files] in file ``config.toml`` to pull files from sondes.
-- Create SSH private key and install public key to sonde.
+- Set [monitored_sondes] in file ``config.toml``. Add the sonde IP address (next section).
+- Set [behavior][fol_remote_dat_files] in file ``config.toml`` with the sonde's proper path.
+- Create SSH key pairs. Keep private key. Install public key to sonde.
 
 
 
