@@ -26,6 +26,7 @@ The following is the list of requirements for the Acbotics' sondes to work with 
 
 - Join adhoc network ``MY_ADHOC_2`` with an IP address such as 192.168.9.12, that is, in the 9.1x range.
 - Activate SSH server.
+- run the GUI in this repository by executing the file ``scripts/run_acb_ss_gui.sh``.
 
 
 
