@@ -25,12 +25,12 @@ The following is the list of requirements for a DDH to download a sonde:
 - Set adhoc network ``MYADHOC``.
 - Set IP address 192.168.9.x. Careful, network-manager has bugs, just mess around until ``save`` button is not greyed out.
 - Set [monitored_sondes] in file ``config.toml``. Add the sonde IP address. 
-- Set [behavior][fol_remote_dat_files] in file ``config.toml`` with the sonde's proper path.
+- Set [behavior][fol_remote_dat_files] in file ``config.toml`` with path to DAT files in sonde. Default seems to be ``/home/acbotics/offload``.
 - Create SSH key pairs. DDH stores private key. Install public key to sonde.
   
 ```console
-   ssh-keygen -t ed25519
-  ssh-copy-id -i id_key_ss.pub acbotics@192.168.9.3
+ssh-keygen -t ed25519
+ssh-copy-id -i id_key_ss.pub acbotics@192.168.9.3
 ```
 
 
@@ -38,6 +38,7 @@ The following is the list of requirements for a DDH to download a sonde:
 ## Notes
 
 For another set of DDH and sondes, remember to create network ADHOC2, ADHOC3, and go on.DDH IP end in 9.x. Sondes IP end in 9.1x.
+If they are NOT using network-manager, you can find scripts for adhoc networks called ``run_adhoc.sh`` in ``/home/acbotics``.
 
 
 
